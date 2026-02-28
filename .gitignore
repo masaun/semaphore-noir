@@ -96,3 +96,9 @@ typechain-types
 snark-artifacts
 **/target
 *.zip
+
+# Node modules
+node_modules/
+bun.lockb
+package-lock.json
+yarn.lock
